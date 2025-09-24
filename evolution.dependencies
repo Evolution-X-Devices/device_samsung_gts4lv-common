@@ -1,0 +1,17 @@
+[
+  {
+    "repository": "hardware_samsung",
+    "target_path": "hardware/samsung",
+    "branch": "vic"
+  },
+  {
+    "repository": "kernel_samsung_sdm670",
+    "target_path": "kernel/samsung/sdm670",
+    "branch": "vic"
+  },
+  {
+    "repository": "vendor_samsung_gts4lv-common",
+    "target_path": "vendor/samsung/gts4lv-common",
+    "branch": "vic"
+  }
+]
